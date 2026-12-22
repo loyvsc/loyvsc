@@ -3,4 +3,4 @@ Hi there ![](https://user-images.githubusercontent.com/18350557/176309783-078594
 
 ### Socials
 
-[![My socials](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/valery-varaksa-7b90b4259/)
+[![My socials](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/valeriy-varaksa-7b90b4259/)
